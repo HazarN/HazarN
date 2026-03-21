@@ -3,8 +3,6 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=hazarn" alt="hazarn" /></a> </p>
 
-- 🔭 I’m currently working on [My water reminder application](https://github.com/HazarN/wring-daugther)
-
 - 🌱 I’m currently learning **.NET9, Entity Framework and React Native**
 
 - 💬 Ask me about **React, JavaScript, TypeScript**
